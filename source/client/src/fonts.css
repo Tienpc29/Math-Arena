@@ -1,0 +1,30 @@
+/* Be Vietnam Pro, bundled locally under the SIL Open Font License (assets/fonts/OFL.txt). */
+@font-face {
+  font-family: "Be Vietnam Pro";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("./assets/fonts/be-vietnam-pro-regular.ttf") format("truetype");
+}
+@font-face {
+  font-family: "Be Vietnam Pro";
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("./assets/fonts/be-vietnam-pro-semibold.ttf") format("truetype");
+}
+@font-face {
+  font-family: "Be Vietnam Pro";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("./assets/fonts/be-vietnam-pro-bold.ttf") format("truetype");
+}
+@font-face {
+  font-family: "Be Vietnam Pro";
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url("./assets/fonts/be-vietnam-pro-extrabold.ttf") format("truetype");
+}
+:root { --font-ui: "Be Vietnam Pro", "Segoe UI", Arial, sans-serif; }

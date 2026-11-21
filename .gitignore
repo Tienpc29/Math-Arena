@@ -1,0 +1,14 @@
+.document-work/
+*.docx
+*.pdf
+LTM09*.md
+**/node_modules/
+**/target/
+**/dist/
+**/.env.local
+**/.env
+**/uploads/
+*.log
+.idea/
+.vscode/
+*.pid
